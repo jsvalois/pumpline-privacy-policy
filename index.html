@@ -3,86 +3,194 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the PumpLine iOS and Android applications.">
   <title>PumpLine Privacy Policy</title>
   <style>
     :root {
       color-scheme: light;
-      --bg: #eef5f1;
+      --background: #eef5f1;
       --panel: #ffffff;
-      --ink: #102f2d;
+      --text: #102f2d;
       --muted: #5d6c68;
-      --line: #cdd8d2;
-      --brand: #0f6b5f;
+      --border: #cdd8d2;
+      --link: #0f6b5f;
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: var(--bg);
-      color: var(--ink);
+      background: var(--background);
+      color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
+      font-size: 17px;
+      line-height: 1.6;
     }
-
     main {
-      width: min(760px, calc(100% - 32px));
-      margin: 48px auto;
-      padding: 28px;
+      width: min(780px, calc(100% - 32px));
+      margin: 40px auto;
+      padding: 32px;
       background: var(--panel);
-      border: 1px solid var(--line);
+      border: 1px solid var(--border);
       border-radius: 8px;
-      box-shadow: 0 18px 50px rgba(16, 47, 45, 0.12);
+      box-shadow: 0 14px 40px rgba(16, 47, 45, 0.1);
     }
-
-    h1 {
-      margin: 0 0 6px;
-      font-size: 2rem;
-      line-height: 1.1;
-    }
-
-    h2 {
-      margin: 28px 0 8px;
-      font-size: 1.05rem;
-    }
-
-    p {
-      margin: 0 0 14px;
-    }
-
-    .meta {
-      color: var(--muted);
-      font-weight: 650;
-    }
-
-    a {
-      color: var(--brand);
+    h1 { margin: 0 0 8px; font-size: 2rem; line-height: 1.2; }
+    h2 { margin: 30px 0 8px; font-size: 1.2rem; line-height: 1.3; }
+    h3 { margin: 22px 0 8px; font-size: 1.05rem; }
+    p { margin: 0 0 14px; }
+    li { margin-bottom: 7px; }
+    .meta { color: var(--muted); font-weight: 650; }
+    a { color: var(--link); }
+    @media (max-width: 520px) {
+      main { margin: 0; width: 100%; padding: 24px 20px; border: 0; }
     }
   </style>
 </head>
 <body>
   <main>
     <h1>Privacy Policy for PumpLine</h1>
-    <p class="meta">Effective date: May 7, 2026</p>
+    <p class="meta">Effective date: August 23, 2026</p>
 
-    <h2>No Data Collection</h2>
-    <p>PumpLine does not collect, store, sell, share, or transmit personal information.</p>
-    <p>The app does not require an account, does not use analytics, does not use advertising, does not track users, and does not collect location data.</p>
+    <p>
+      PumpLine is developed by Jean-Sebastien Valois. This Privacy Policy
+      applies to the Apple and Android versions of PumpLine.
+    </p>
 
-    <h2>On-Device Calculations</h2>
-    <p>User-entered pump, hose, nozzle, flow, elevation, water source, and appliance loss values are used only to perform calculations on the device. These values are not sent to the developer or any third party.</p>
+    <h2>Summary</h2>
+    <p>
+      PumpLine does not require an account and does not operate a
+      developer-controlled server. PumpLine does not include advertising,
+      analytics, tracking, or third-party crash-reporting SDKs. The developer
+      does not collect, receive, sell, or use personal information for
+      advertising or marketing.
+    </p>
 
-    <h2>Third-Party Services</h2>
-    <p>PumpLine does not include third-party analytics, advertising SDKs, or tracking services.</p>
-    <p>Apple may collect limited diagnostics, crash, or usage information according to the user's device settings and Apple's privacy policies. PumpLine does not control or receive personal data from those Apple services.</p>
+    <h2>Pump Setup Data</h2>
+    <p>
+      PumpLine allows users to create and save Pump Setups. This information
+      may include a department name, apparatus and discharge identification,
+      hose and nozzle details, operating values, field-test status, dates,
+      preferences, and related technical information.
+    </p>
+    <p>
+      Calculations are performed on the device. PumpLine does not automatically
+      transmit Pump Setup data to the developer.
+    </p>
 
-    <h2>Educational Use</h2>
-    <p>PumpLine is an educational and reference tool. Calculations are estimates and should be verified against local equipment, manufacturer data, pump charts, training, and departmental procedures.</p>
+    <h3>Apple Devices</h3>
+    <p>
+      Pump Setups and related preferences are stored on the device. When iCloud
+      is available, PumpLine may use the user's private iCloud account to
+      synchronize Pump Setups and apparatus ordering between the user's Apple
+      devices.
+    </p>
+    <p>
+      Apple processes and stores this information according to the user's
+      iCloud settings and Apple's privacy policies. PumpLine does not receive
+      the user's Apple account credentials.
+    </p>
+
+    <h3>Android Devices</h3>
+    <p>
+      Pump Setups and related preferences are stored locally on the device.
+      Depending on the user's Android device and Google account settings,
+      Android may include locally stored PumpLine data in system backup and
+      restoration services.
+    </p>
+    <p>
+      Google and the device manufacturer process this backup information
+      according to their respective settings and privacy policies. PumpLine
+      does not receive the user's Google account credentials.
+    </p>
+
+    <h2>Camera Access</h2>
+    <p>
+      PumpLine requests camera access only when the user chooses to scan a
+      PumpLine Pump Setup QR code.
+    </p>
+    <p>
+      Camera images are processed on the device for QR-code recognition.
+      PumpLine does not save camera images or video and does not transmit them
+      to the developer.
+    </p>
+    <p>
+      Users may deny camera access. Other PumpLine features remain available,
+      but QR-code scanning will not function.
+    </p>
+
+    <h2>User-Initiated Sharing</h2>
+    <p>
+      PumpLine allows users to share Pump Setups through QR codes, Pump Setup
+      files, Setup Images, and the device's system sharing features.
+    </p>
+    <p>
+      Sharing occurs only after the user chooses a sharing action. Shared
+      content may include the department, apparatus, discharge, configuration,
+      status, and operating information contained in the selected Pump Setup.
+    </p>
+    <p>
+      The user chooses the recipient or external application used for sharing.
+      After information is shared, its handling is governed by the recipient
+      and the selected application or service. PumpLine does not control copies
+      stored outside the app.
+    </p>
+
+    <h2>Data Collection and Tracking</h2>
+    <p>PumpLine does not:</p>
+    <ul>
+      <li>Require user registration or an account</li>
+      <li>Collect names, email addresses, phone numbers, or contact lists</li>
+      <li>Collect location information</li>
+      <li>Use advertising or tracking technologies</li>
+      <li>Use analytics services</li>
+      <li>Sell personal information</li>
+      <li>Automatically share Pump Setup information</li>
+      <li>Operate a backend service that receives Pump Setup data</li>
+    </ul>
+    <p>
+      Apple, Google, and device manufacturers may independently process
+      installation, purchase, backup, diagnostic, or device information
+      according to the user's platform settings and their own privacy policies.
+    </p>
+
+    <h2>Data Retention and Deletion</h2>
+    <p>
+      Saved Pump Setups remain on the device until the user deletes them or
+      removes the app.
+    </p>
+    <p>
+      Users can delete individual Pump Setups from within PumpLine. On Apple
+      devices, deleting a synchronized Pump Setup updates the Pump Setup library
+      stored through iCloud. Platform backup copies may remain for a period
+      determined by Apple, Google, the device manufacturer, or the user's
+      account settings.
+    </p>
+    <p>
+      Removing PumpLine deletes its locally stored app data according to the
+      operating system's normal application-removal process. Information
+      previously shared with another person or service must be deleted from
+      that destination separately.
+    </p>
+
+    <h2>Data Security</h2>
+    <p>
+      PumpLine relies on the security protections provided by Apple and Android
+      operating systems for local storage, iCloud synchronization, system
+      backups, camera permissions, and sharing. PumpLine does not operate an
+      external database containing user information.
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      This Privacy Policy may be updated when PumpLine's functionality or
+      data-handling practices change. The effective date at the top of this
+      page identifies the latest revision.
+    </p>
 
     <h2>Contact</h2>
-    <p>For questions about this privacy policy, contact <a href="mailto:jsvalois@gmail.com">jsvalois@gmail.com</a>.</p>
+    <p>
+      For privacy questions or requests, contact Jean-Sebastien Valois at
+      <a href="mailto:jsvalois@gmail.com">jsvalois@gmail.com</a>.
+    </p>
   </main>
 </body>
 </html>
